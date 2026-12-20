@@ -26,6 +26,6 @@ Education*
 George Mason University
 - Graduate Computing Foundations Certificate — In progress
 - Intended graduate pathway: MS in Software Engineering
-- 
+
 Professional Interests
 Software engineering, systems engineering, technical solutions engineering, and aerospace technology.
