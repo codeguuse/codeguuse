@@ -1,34 +1,66 @@
-Garrett LaMarche
-Software Engineering | Systems Engineering | Aerospace
+# Garrett LaMarche
 
-Currently pursuing graduate studies in computing at George Mason University, with the intention of completing an MS in Software Engineering.
+**Software Engineering | Systems Engineering | Aerospace**
 
-My background in aviation and aerospace informs my approach to software development, systems integration, technical problem-solving, and engineering design.
+I am pursuing graduate studies in computing at George Mason
+University, with the goal of completing an MS in Software
+Engineering.
 
-Technical Skills
-- Languages: C, Java, Python
-- Development tools: Git, GitHub, Linux, VS Code, Eclipse
-- Computer science: Data structures, algorithms, memory management, object-oriented programming
-- Engineering interests: Software architecture, systems integration, simulation, and quantitative systems
+My background in aviation and aerospace informs my approach to
+technical problem-solving, software development, systems
+integration, and engineering design.
 
-Selected Projects
+## Technical Skills
 
--Quantitative Strategy Platform	
-Personal software development project focused on strategy research, backtesting, and automated trading infrastructure.
+- **Languages:** C, Java, Python, Visual Basic .NET
+- **Development Tools:** Git, GitHub, Linux, Visual Studio,
+  VS Code, Eclipse
+- **Computer Science:** Data structures, algorithms, dynamic
+  memory management, object-oriented programming
+- **Engineering Interests:** Software architecture, systems
+  integration, simulation, and quantitative systems
 
--Checkout Queue Simulator	
-C-based simulation using linked lists, dynamic memory, and FIFO queues.
-RFID Sequence Decoder	Binary data processing, transmission validation, and identifier extraction in C.
+## Selected Projects
 
--Loan Amortization Calculator	
-Financial calculations, input validation, and iterative schedule generation in C.
+### Quantitative Strategy Platform
 
-*Project repositories are maintained privately. Access and technical walkthroughs are available upon request.
-Education*
+An ongoing personal software development project focused on
+systematic strategy research, backtesting, and automated
+trading infrastructure.
 
-George Mason University
-- Graduate Computing Foundations Certificate — In progress
-- Intended graduate pathway: MS in Software Engineering
+### [Coursework](https://github.com/codeguuse/Coursework)
 
-Professional Interests
-Software engineering, systems engineering, technical solutions engineering, and aerospace technology.
+Selected programming projects organized by institution.
+
+**George Mason University**
+
+- **Checkout Queue Simulator (C):** Queue data structures,
+  dynamic memory, and discrete-time simulation.
+- **RFID Sequence Decoder (C):** Binary data processing,
+  parity validation, and identifier extraction.
+- **Loan Amortization Calculator (C):** Input validation,
+  financial calculations, and payment schedule generation.
+
+**UCLA Extension**
+
+- **Desert Vistas Rental Calculator (Visual Basic .NET):**
+  Windows Forms application demonstrating event-driven
+  programming, graphical interface development, and
+  business logic.
+
+*Project repositories are private. Access and technical
+walkthroughs are available upon request.*
+
+## Computing Education
+
+- **George Mason University:** Graduate Computing Foundations
+  Certificate — in progress; planned MS in Software Engineering
+  pathway.
+- **Western Governors University:** Undergraduate coursework
+  toward a BS in Software Engineering (2022–2023).
+- **UCLA Extension:** Applications Programming coursework (2021).
+
+## Professional Interests
+
+Software engineering, systems engineering, technical
+solutions engineering, integration, and aerospace technology.
