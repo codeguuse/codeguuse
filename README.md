@@ -12,13 +12,16 @@ Technical Skills
 - Engineering interests: Software architecture, systems integration, simulation, and quantitative systems
 
 Selected Projects
-Project	Description
-Quantitative Strategy Platform	Personal software development project focused on strategy research, backtesting, and automated trading infrastructure.
 
-Checkout Queue Simulator	C-based simulation using linked lists, dynamic memory, and FIFO queues.
+-Quantitative Strategy Platform	
+Personal software development project focused on strategy research, backtesting, and automated trading infrastructure.
+
+-Checkout Queue Simulator	
+C-based simulation using linked lists, dynamic memory, and FIFO queues.
 RFID Sequence Decoder	Binary data processing, transmission validation, and identifier extraction in C.
 
-Loan Amortization Calculator	Financial calculations, input validation, and iterative schedule generation in C.
+-Loan Amortization Calculator	
+Financial calculations, input validation, and iterative schedule generation in C.
 
 *Project repositories are maintained privately. Access and technical walkthroughs are available upon request.
 Education*
